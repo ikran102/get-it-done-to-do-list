@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Get It Done - Kanban Board</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        
+        <div id="header-area">
+            <h1>Get It Done - Kanban</h1>
+            <div id="date-time-display"></div>
+            <div id="input-area">
+                <input type="text" id="task-input" placeholder="Enter a new task..." aria-label="New task entry">
+                <button id="add-button">Add Task</button>
+            </div>
+        </div>
+
+        <div id="kanban-board">
+            
+            <div class="column" id="todo-column">
+                <h2 class="column-header">To Do</h2>
+                <ul class="task-list" id="todo-list">
+                    </ul>
+            </div>
+
+            <div class="column" id="progress-column">
+                <h2 class="column-header">In Progress</h2>
+                <ul class="task-list" id="progress-list">
+                    </ul>
+            </div>
+
+            <div class="column" id="completed-column">
+                <h2 class="column-header">Completed</h2>
+                <ul class="task-list" id="completed-list">
+                    </ul>
+            </div>
+
+        </div>
+        
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
